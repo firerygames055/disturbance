@@ -80,7 +80,7 @@ local entity = spawner.Create({
     Death = {
         Type = "Guiding",
         Hints = {
-            "You died to Dizturbance.",
+            "You died to Disturbance.",
             "When it appears, the room turns pink.",
             "The sound is your only warning.",
             "Hide quickly."
