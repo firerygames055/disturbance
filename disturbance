@@ -132,7 +132,7 @@ entity:SetCallback("OnDespawned", function()
     end
 end)
 
--- Jumpscare khi chết
+-- Jumpscare
 entity:SetCallback("OnDamagePlayer", function(newHealth)
     local player = game.Players.LocalPlayer
     local playerGui = player:WaitForChild("PlayerGui")
@@ -289,8 +289,8 @@ end)
 -- RUN ENTITY (ONLY ONCE)
 entity:Run()
 
--- ACHIVIEVEMENTS
-entity:SetCallback("OnDespawned", function()
+--- ACHIEVEMENTS
+task.spawn(function()
 ---====== Load achievement giver ======---
 local achievementGiver = loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()
 
@@ -301,5 +301,4 @@ achievementGiver({
     Reason = "Encounter disturbance",
     Image = "rbxassetid://77519191312265"
 })
-
 end)
