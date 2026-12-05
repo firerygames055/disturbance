@@ -290,6 +290,7 @@ end)
 entity:Run()
 
 --- ACHIEVEMENTS
+entity:SetCallback("OnDespawned", function()
 task.spawn(function()
 ---====== Load achievement giver ======---
 local achievementGiver = loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()
@@ -301,4 +302,5 @@ achievementGiver({
     Reason = "Encounter disturbance",
     Image = "rbxassetid://77519191312265"
 })
+end)
 end)
