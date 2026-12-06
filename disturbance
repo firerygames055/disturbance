@@ -292,6 +292,12 @@ entity:Run()
 --- ACHIEVEMENTS
 entity:SetCallback("OnDespawned", function()
 task.spawn(function()
+---====== one time achievemnt lock ======---
+if workspace:GetAttribute("DisturbanceAchievementExecuted") then
+    return
+end
+
+workspace:SetAttribute("DisturbanceAchievementExecuted", true)
 ---====== Load achievement giver ======---
 local achievementGiver = loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()
 
